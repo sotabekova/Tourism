@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+  </head>
+  <body>
+    <div class="nav-div">
+      <nav class="navbar">
+        <div>LOGO</div>
+        <div class="nav-info-div">
+          <p class="info-text">Home</p>
+          <p class="info-text">history</p>
+          <p class="info-text">Cuisine</p>
+          <p class="info-text">Book a guide</p>
+          <p class="info-text">Contact us</p>
+        </div>
+
+        <div class="burger-div">
+          <div>
+            <i class="fa-solid fa-moon"></i><i class="fa-regular fa-moon"></i>
+          </div>
+          <p class="burger" id="burgerbtn">&#9776;</p>
+
+          <p class="xmenu" id="xbutton">&times;</p>
+        </div>
+      </nav>
+
+      <ul>
+        <li>Home</li>
+
+        <li>History</li>
+
+        <li>Cuisine</li>
+
+        <li>Book a guide</li>
+
+        <li>Contact us</li>
+      </ul>
+    </div>
+    <div class="uzbekistan-img-div">
+      <div>
+        <p class="discover-text"><span>Discover Uzbekistan</span></p>
+        <div class="discover-subtext">
+          <p>
+            Uzbekistan is a mysterious country of the East, where the history of
+            cities gathered in legends, where the sun
+            <br />shines all year round and this reflects the unique nature and
+            beautiful hearts of people.
+          </p>
+        </div>
+      </div>
+      <div class="button-div">
+        <button class="learn-more">Learn More</button>
+      </div>
+    </div>
+
+    <div class="container">
+      <section class="sec1"></section>
+      <section class="sec2">
+        <div class="top-lctn-div"><p>Top Locations in Tashkent</p></div>
+        <div class="lctn-cards-div">
+          <div id="lctn-card" class="lctn-card1"></div>
+          <div id="lctn-card" class="lctn-card2"></div>
+          <div id="lctn-card" class="lctn-card3"></div>
+          <div id="lctn-card" class="lctn-card4"></div>
+          <div id="lctn-card" class="lctn-card5"></div>
+        </div>
+        <div class="lctn-card-text-div">
+          <div class="lctn-card-text"><p>Chorsu Bazaar</p></div>
+          <div class="lctn-card-text">New Uzbekistan Park</div>
+          <div class="lctn-card-text">Hasti - Imom</div>
+          <div class="lctn-card-text">Tashkent Metro</div>
+          <div class="lctn-card-text">Tashkent Telebashnya</div>
+        </div>
+        <div class="button2-div">
+          <button class="Explore-more">Explore More</button>
+        </div>
+      </section>
+      <section class="sec3">
+        <div class="prvnc-text-div"><p>Provinces of Uzbekistan</p></div>
+        <div class="prvncs-div-r1">
+          <div class="prvnc-div" id="andijan-div"></div>
+          <div class="prvnc-div" id="khiva-div"></div>
+          <div class="prvnc-div" id="tashkent-div"></div>
+          <div class="prvnc-div" id="namangan-div"></div>
+        </div>
+        <div class="prvncs-div-r1-text">
+          <div class="prvnc-div-txt">
+            <p class="prvnc">Andijan</p>
+            <p class="prvnc-info">
+              Andijan is one of the oldest cities in Uzbekistan, located in the
+              Fergana Valley. Today, Andijan is an important center of trade,
+              culture, and education in the region.
+            </p>
+          </div>
+          <div class="prvnc-div-txt">
+            <p class="prvnc">Kharezm</p>
+            <p class="prvnc-info">
+              Khorezm is a historic region in northwestern Uzbekistan, along the
+              Amu Darya River. It was once the heart of the powerful Khwarazmian
+              Empire and an important center of science and culture in the
+              Islamic Golden Age.
+            </p>
+          </div>
+          <div class="prvnc-div-txt">
+            <p class="prvnc">Tashkent</p>
+            <p class="prvnc-info">
+              Tashkent Province surrounds the capital city of Uzbekistan but
+              does not include it. The province is known for its mountains,
+              rivers, and beautiful nature spots, like the Chimgan mountains and
+              Charvak reservoir.
+            </p>
+          </div>
+          <div class="prvnc-div-txt">
+            <p class="prvnc">Namangan</p>
+            <p class="prvnc-info">
+              Namangan is a city in the Fergana Valley of eastern Uzbekistan. It
+              is famous for its beautiful gardens, traditional crafts, and
+              vibrant bazaars. The city is also an important cultural center,
+              known for its history and hospitality.
+            </p>
+          </div>
+        </div>
+        <div class="prvncs-div-r2">
+          <div class="prvnc-div" id="bukhara-div"></div>
+          <div class="prvnc-div" id="fergana-div"></div>
+          <div class="prvnc-div" id="Jizzakh-div"></div>
+          <div class="prvnc-div" id="sur-div"></div>
+        </div>
+        <div class="prvncs-div-r2-text">
+          <div class="prvnc-div-txt">
+            <p class="prvnc">Bukhara</p>
+            <p class="prvnc-info">
+              Bukhara is one of the oldest cities in Uzbekistan, with over two
+              thousand years of history. It was a major center of trade,
+              scholarship, and Islamic culture along the Silk Road. Today,
+              Bukhara is famous for its ancient mosques
+            </p>
+          </div>
+          <div class="prvnc-div-txt">
+            <p class="prvnc">Fergana</p>
+            <p class="prvnc-info">
+              Fergana is a city in eastern Uzbekistan, located in the fertile
+              Fergana Valley. It is known for its green parks, wide streets, and
+              mild climate. The city is also famous for traditional crafts,
+              especially Fergana silk, which has been produced there for
+              centuries.
+            </p>
+          </div>
+          <div class="prvnc-div-txt">
+            <p class="prvnc">Jizzakh</p>
+            <p class="prvnc-info">
+              Jizzakh is a city in central Uzbekistan, located between the
+              steppe and the mountains. It has long been a crossroads for trade
+              and travel, connecting important routes of the Silk Road. Today,
+              the region is known for its natural beauty, fertile land, and
+              historical sites.
+            </p>
+          </div>
+          <div class="prvnc-div-txt">
+            <p class="prvnc">Surkhandaryo</p>
+            <p class="prvnc-info">
+              Surkhandaryo is a region in southern Uzbekistan, bordering
+              Afghanistan and Tajikistan. It is known for its warm climate,
+              fertile valleys, and ancient archaeological sites such as Termez.
+              The area has a rich history as a Silk Road hub and today is also
+              famous for agriculture, especially cotton and fruits.
+            </p>
+          </div>
+        </div>
+        <div class="button3-div">
+          <button class="explore2-more">Explore New provinces</button>
+        </div>
+      </section>
+      <section class="sec4">
+        <div class="glry-text-div"><p>Photo Gallery</p></div>
+        <div class="Glry-grid">
+          <div class="glry-img1" id="glry-img"></div>
+          <div class="glry-img2" id="glry-img"></div>
+          <div class="glry-img3" id="glry-img"></div>
+          <div class="glry-img4" id="glry-img"></div>
+          <div class="glry-img5" id="glry-img"></div>
+          <div class="glry-img6" id="glry-img"></div>
+          <div class="glry-img7" id="glry-img"></div>
+          <div class="glry-img8" id="glry-img"></div>
+        </div>
+        <div class="button4-div">
+          <a href="https://www.istockphoto.com/photos/uzbekistan">
+            <button class="Veiw-more">
+              Veiw More. <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </a>
+        </div>
+      </section>
+    </div>
+    <section>
+      <div class="footer-div">
+        <div class="footer-con">
+          <div id="map"></div>
+          <form class="login-container">
+            <h1>Contact Us</h1>
+
+            <div class="input-group">
+              <label for="email">NAME</label>
+              <input type="text" id="email" placeholder="your name" />
+            </div>
+
+            <div class="input-group">
+              <label for="password">PHONE NUMBER</label>
+              <input type="number" id="password" placeholder="12-345-67-89" />
+            </div>
+
+            <button class="formbtn" type="submit">SIGN IN</button>
+
+            <div class="divider"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,773 @@
+:root {
+  --primary: #000000;
+  --secondary: #FFFFFF;
+  --accent: #5bb5ff;
+  --shadow: 8px 8px 0px var(--primary);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.navbar {
+  background-color: #225cb4;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+  padding: 0px 42px;
+}
+
+.nav-info-div {
+  display: flex;
+}
+.info-text {
+  margin-right: 40px;
+}
+
+.burger-div {
+  display: flex;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+.xmenu {
+  display: none;
+  z-index: 1001;
+}
+
+ul {
+  display: none;
+  color: white;
+  background-color: #225cb4;
+  font-size: 22px;
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 250px;
+  font-size: 22px;
+  list-style: none;
+  padding: 40px 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  z-index: 1000;
+
+  transform: translateX(100%);
+  transition: transform 0.3s ease-in-out;
+}
+
+.show {
+  transform: translateX(0);
+  display: flex;
+  flex-direction: column;
+}
+
+.uzbekistan-img-div {
+  /* max-width: 100%; */
+  height: 750px;
+  width: 100%;
+  background-image: url(./media/Main-img.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.discover-text {
+  color: white;
+  font-size: 70px;
+  display: flex;
+  justify-content: center;
+  padding-top: 300px;
+  font-weight: bold;
+  letter-spacing: 7px;
+  cursor: pointer;
+}
+
+.discover-text span {
+  transition: 0.5s linear;
+}
+.discover-text:hover span:nth-child(1) {
+  margin-right: 5px;
+}
+.discover-text:hover span:nth-child(1):after {
+  content: "'";
+}
+.discover-text:hover span:nth-child(2) {
+  margin-left: 30px;
+}
+.discover-text:hover span {
+  color: #fff;
+  text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 40px #fff;
+}
+
+.discover-subtext {
+  color: white;
+  font-size: 22px;
+  text-align: center;
+  padding-top: 15px;
+}
+
+.button-div {
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+button.learn-more {
+  cursor: pointer;
+  font-weight: 600;
+  cursor: pointer;
+  color: #f9f8f7;
+  text-transform: uppercase;
+  padding: 1.25em 2em;
+  background: #2c5da1;
+  border: 2px solid #173663;
+  border-radius: 0.75em;
+  -webkit-transform-style: preserve-3d;
+  transform-style: preserve-3d;
+  -webkit-transition: background 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-transform 150ms cubic-bezier(0, 0, 0.58, 1);
+  transition: transform 150ms cubic-bezier(0, 0, 0.58, 1),
+    background 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-transform 150ms cubic-bezier(0, 0, 0.58, 1);
+}
+
+button.learn-more::before {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #2c5da1;
+  border-radius: inherit;
+
+  -webkit-transform: translate3d(0, 0.75em, -1em);
+  transform: translate3d(0, 0.75em, -1em);
+  transition: transform 150ms cubic-bezier(0, 0, 0.58, 1),
+    box-shadow 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-transform 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-box-shadow 150ms cubic-bezier(0, 0, 0.58, 1);
+}
+
+button.learn-more:hover {
+  background: #2c5da1;
+  -webkit-transform: translate(0, 0.25em);
+  transform: translate(0, 0.25em);
+}
+
+button.learn-more:hover::before {
+  -webkit-box-shadow: 0 0 0 2px #173663, 0 0.5em 0 0 #2c5da1;
+  box-shadow: 0 0 0 2px #173663, 0 0.5em 0 0 #2c5da1;
+  -webkit-transform: translate3d(0, 0.5em, -1em);
+  transform: translate3d(0, 0.5em, -1em);
+}
+
+button.learn-more:active {
+  background: #173663;
+  -webkit-transform: translate(0em, 0.75em);
+  transform: translate(0em, 0.75em);
+}
+
+button.learn-more:active::before {
+  -webkit-box-shadow: 0 0 0 2px #173663, 0 0 #2c5da1;
+  box-shadow: 0 0 0 2px #173663, 0 0 #2c5da1;
+  -webkit-transform: translate3d(0, 0, -1em);
+  transform: translate3d(0, 0, -1em);
+}
+
+.top-lctn-div {
+  font-size: 60px;
+  padding-top: 100px;
+  padding-left: 55px;
+}
+
+.lctn-cards-div {
+  padding-left: 60px;
+  padding-top: 40px;
+  display: flex;
+  gap: 44px;
+}
+
+#lctn-card {
+  width: 230px;
+  height: 230px;
+  background-color: #173663;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lctn-card1 {
+  background-image: url(./media/crsubazaar.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.lctn-card2 {
+  background-image: url(./media/yangi-uzb.jpg);
+  background-size: cover;
+}
+.lctn-card3 {
+  background-image: url(./media/hastimom.jpg);
+  background-size: cover;
+}
+
+.lctn-card4 {
+  background-image: url(./media/metro.jpg);
+  background-size: cover;
+}
+
+.lctn-card5 {
+  background-image: url(./media/bashnya.jpg);
+  background-size: cover;
+}
+#lctn-card:hover {
+  transform: scale(1.1);
+  box-shadow: 10px 12px 20px rgba(11, 32, 67, 0.549);
+}
+
+.lctn-card-text-div {
+  font-size: 25px;
+  padding-left: 60px;
+  padding-top: 25px;
+  display: flex;
+  gap: 44px;
+}
+
+.lctn-card-text {
+  width: 230px;
+}
+
+.button2-div {
+  display: flex;
+  justify-content: center;
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+button.Explore-more {
+  cursor: pointer;
+  font-weight: 600;
+  cursor: pointer;
+  color: #f9f8f7;
+  text-transform: uppercase;
+  padding: 1.5em 2.8em;
+  background: #2c5da1;
+  border: 2px solid #173663;
+  border-radius: 0.75em;
+  -webkit-transform-style: preserve-3d;
+  transform-style: preserve-3d;
+  -webkit-transition: background 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-transform 150ms cubic-bezier(0, 0, 0.58, 1);
+  transition: transform 150ms cubic-bezier(0, 0, 0.58, 1),
+    background 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-transform 150ms cubic-bezier(0, 0, 0.58, 1);
+}
+
+button.Explore-more::before {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #2c5da1;
+  border-radius: inherit;
+
+  -webkit-transform: translate3d(0, 0.75em, -1em);
+  transform: translate3d(0, 0.75em, -1em);
+  transition: transform 150ms cubic-bezier(0, 0, 0.58, 1),
+    box-shadow 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-transform 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-box-shadow 150ms cubic-bezier(0, 0, 0.58, 1);
+}
+
+button.Explore-more:hover {
+  background: #2c5da1;
+  -webkit-transform: translate(0, 0.25em);
+  transform: translate(0, 0.25em);
+}
+
+button.Explore-more:hover::before {
+  -webkit-box-shadow: 0 0 0 2px #173663, 0 0.5em 0 0 #2c5da1;
+  box-shadow: 0 0 0 2px #173663, 0 0.5em 0 0 #2c5da1;
+  -webkit-transform: translate3d(0, 0.5em, -1em);
+  transform: translate3d(0, 0.5em, -1em);
+}
+
+button.Explore-more:active {
+  background: #173663;
+  -webkit-transform: translate(0em, 0.75em);
+  transform: translate(0em, 0.75em);
+}
+
+button.Explore-more:active::before {
+  -webkit-box-shadow: 0 0 0 2px #173663, 0 0 #2c5da1;
+  box-shadow: 0 0 0 2px #173663, 0 0 #2c5da1;
+  -webkit-transform: translate3d(0, 0, -1em);
+  transform: translate3d(0, 0, -1em);
+}
+
+.prvnc-text-div {
+  font-size: 60px;
+  padding-top: 70px;
+  padding-left: 55px;
+}
+
+.prvncs-div-r1 {
+  display: flex;
+  gap: 44px;
+  padding-left: 55px;
+  padding-top: 60px;
+}
+
+.prvnc-div {
+  background-color: navy;
+  height: 300px;
+  width: 300px;
+}
+
+#andijan-div {
+  background-image: url(./media/andijjan.jpg);
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+}
+
+/* .atext{
+  align-self: center;
+  display: none;
+}
+
+#andijan-div:hover {
+  .atext{
+    display: block;
+  }
+} */
+
+#khiva-div {
+  background-image: url(./media/kharezm.jpg);
+  background-size: cover;
+}
+
+#tashkent-div {
+  background-image: url(./media/tashkent.jpg);
+  background-size: cover;
+}
+
+#namangan-div {
+  background-image: url(./media/namangan.jpg);
+  background-size: cover;
+}
+
+.prvncs-div-r2 {
+  display: flex;
+  gap: 44px;
+  padding-left: 55px;
+  padding-top: 60px;
+}
+
+#bukhara-div {
+  background-image: url(./media/bukhara.jpg);
+  background-size: cover;
+}
+
+#fergana-div {
+  background-image: url(./media/Fergana.jpg);
+  background-size: cover;
+}
+
+#Jizzakh-div {
+  background-image: url(./media/nurata.jpg);
+  background-size: cover;
+}
+
+#sur-div {
+  background-image: url(./media/surhandaryo.png);
+  background-size: cover;
+}
+
+button.explore2-more {
+  cursor: pointer;
+  font-weight: 600;
+  cursor: pointer;
+  color: #f9f8f7;
+  text-transform: uppercase;
+  padding: 1.25em 2em;
+  background: #2c5da1;
+  border: 2px solid #173663;
+  border-radius: 0.75em;
+  -webkit-transform-style: preserve-3d;
+  transform-style: preserve-3d;
+  -webkit-transition: background 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-transform 150ms cubic-bezier(0, 0, 0.58, 1);
+  transition: transform 150ms cubic-bezier(0, 0, 0.58, 1),
+    background 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-transform 150ms cubic-bezier(0, 0, 0.58, 1);
+}
+
+button.explore2-more::before {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #2c5da1;
+  border-radius: inherit;
+
+  -webkit-transform: translate3d(0, 0.75em, -1em);
+  transform: translate3d(0, 0.75em, -1em);
+  transition: transform 150ms cubic-bezier(0, 0, 0.58, 1),
+    box-shadow 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-transform 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-box-shadow 150ms cubic-bezier(0, 0, 0.58, 1);
+}
+
+button.explore2-more:hover {
+  background: #2c5da1;
+  -webkit-transform: translate(0, 0.25em);
+  transform: translate(0, 0.25em);
+}
+
+button.explore2-more:hover::before {
+  -webkit-box-shadow: 0 0 0 2px #173663, 0 0.5em 0 0 #2c5da1;
+  box-shadow: 0 0 0 2px #173663, 0 0.5em 0 0 #2c5da1;
+  -webkit-transform: translate3d(0, 0.5em, -1em);
+  transform: translate3d(0, 0.5em, -1em);
+}
+
+button.explore2-more:active {
+  background: #173663;
+  -webkit-transform: translate(0em, 0.75em);
+  transform: translate(0em, 0.75em);
+}
+
+button.explore2-more::before {
+  -webkit-box-shadow: 0 0 0 2px #173663, 0 0 #2c5da1;
+  box-shadow: 0 0 0 2px #173663, 0 0 #2c5da1;
+  -webkit-transform: translate3d(0, 0, -1em);
+  transform: translate3d(0, 0, -1em);
+}
+
+.button3-div {
+  display: flex;
+  justify-content: center;
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+.glry-text-div {
+  font-size: 60px;
+  padding-top: 50px;
+  padding-left: 50px;
+}
+
+#glry-img {
+  margin: 10px;
+}
+
+.Glry-grid {
+  display: grid;
+  grid-template-columns: 100px 100px 100px 100px 100px 100px 100px 100px 100px 100px 100px 100px 100px 100px;
+  grid-template-rows: 100px 100px 100px 100px 100px 100px 100px 100px 100px 100px 100px;
+}
+
+.glry-img1 {
+  background-image: url(./media/lagan.jpg);
+  grid-row: 1/5;
+  grid-column: 1/5;
+}
+.glry-img2 {
+  background-image: url(./media/mosque.jpg);
+  background-size: cover;
+  grid-row: 1/5;
+  grid-column: 5/11;
+}
+.glry-img3 {
+  background-image: url(./media/shirin.jpg);
+  background-size: cover;
+  grid-row: 1/5;
+  grid-column: 11/15;
+}
+
+.glry-img4 {
+  background-image: url(./media/glrytash.jpg);
+  background-size: cover;
+  grid-row: 5/8;
+  grid-column: 1/8;
+}
+
+.glry-img5 {
+  background-image: url(./media/glrybozor.webp);
+  background-size: cover;
+  grid-row: 5/8;
+  grid-column: 8/15;
+}
+
+.glry-img6 {
+  background-image: url(./media/samsa-uzbekistan-food-cuisine.jpg);
+  background-size: cover;
+  grid-row: 8/12;
+  grid-column: 1/5;
+}
+
+.glry-img7 {
+  background-image: url(./media/glrysamar.webp);
+  background-size: cover;
+  grid-row: 8/12;
+  grid-column: 5/11;
+}
+
+.glry-img8 {
+  background-image: url(./media/glrybuil.webp);
+  background-size: cover;
+  grid-row: 8/12;
+  grid-column: 11/15;
+}
+
+.button4-div {
+  display: flex;
+  justify-content: center;
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+button.Veiw-more {
+  cursor: pointer;
+  font-weight: 600;
+  cursor: pointer;
+  color: #f9f8f7;
+  text-transform: uppercase;
+  padding: 1.5em 2.8em;
+  background: #2c5da1;
+  border: 2px solid #173663;
+  border-radius: 0.75em;
+  -webkit-transform-style: preserve-3d;
+  transform-style: preserve-3d;
+  -webkit-transition: background 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-transform 150ms cubic-bezier(0, 0, 0.58, 1);
+  transition: transform 150ms cubic-bezier(0, 0, 0.58, 1),
+    background 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-transform 150ms cubic-bezier(0, 0, 0.58, 1);
+}
+
+button.Veiw-more::before {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #2c5da1;
+  border-radius: inherit;
+
+  -webkit-transform: translate3d(0, 0.75em, -1em);
+  transform: translate3d(0, 0.75em, -1em);
+  transition: transform 150ms cubic-bezier(0, 0, 0.58, 1),
+    box-shadow 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-transform 150ms cubic-bezier(0, 0, 0.58, 1),
+    -webkit-box-shadow 150ms cubic-bezier(0, 0, 0.58, 1);
+}
+
+button.Veiw-more:hover {
+  background: #2c5da1;
+  -webkit-transform: translate(0, 0.25em);
+  transform: translate(0, 0.25em);
+}
+
+button.Veiw-more:hover::before {
+  -webkit-box-shadow: 0 0 0 2px #173663, 0 0.5em 0 0 #2c5da1;
+  box-shadow: 0 0 0 2px #173663, 0 0.5em 0 0 #2c5da1;
+  -webkit-transform: translate3d(0, 0.5em, -1em);
+  transform: translate3d(0, 0.5em, -1em);
+}
+
+button.Veiw-more:active {
+  background: #173663;
+  -webkit-transform: translate(0em, 0.75em);
+  transform: translate(0em, 0.75em);
+}
+
+button.Veiw-more:active::before {
+  -webkit-box-shadow: 0 0 0 2px #173663, 0 0 #2c5da1;
+  box-shadow: 0 0 0 2px #173663, 0 0 #2c5da1;
+  -webkit-transform: translate3d(0, 0, -1em);
+  transform: translate3d(0, 0, -1em);
+}
+
+.footer-div {
+  display: flex;
+  justify-content: center;
+  height: 500px;
+  width: 100%;
+  background-color: #173663;
+}
+
+.footer-con {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px;
+  grid-template-rows: 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px 60px;
+}
+
+#map {
+  margin: 20px;
+  grid-column: 1/15;
+  grid-row: 1/9;
+}
+
+.form-div {
+  background-color: white;
+  grid-column: 16/24;
+  grid-row: 1/5;
+  margin: 20px;
+}
+body.dark-mode {
+  background-color: rgb(2, 12, 38);
+  color: white;
+  
+}
+body.dark-mode .navbar {
+  background-color: #000; /* black nav */
+}
+
+.login-container {
+  margin: 20px;
+   grid-column: 16/24;
+  grid-row: 1/9;
+  border: 1px solid var(--primary);
+  padding: 40px 30px;
+  background-color: var(--secondary);
+  box-shadow: var(--shadow);
+  border-radius: 12px;
+}
+
+.login-container::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  right: -6px;
+  bottom: -6px;
+  border: 1px solid var(--primary);
+  z-index: -1;
+  border-radius: 12px;
+}
+
+h1 {
+  color: var(--primary);
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid var(--primary);
+  background-color: var(--secondary);
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s;
+}
+
+input:focus {
+  box-shadow: 4px 4px 0px var(--primary);
+}
+
+.formbtn{
+  width: 100%;
+  padding: 12px;
+  background-color: var(--accent);
+  color: var(--secondary);
+  border: 2px solid var(--primary);
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s;
+}
+
+.formbtn:hover {
+  box-shadow: 4px 4px 0px var(--primary);
+  transform: translate(-2px, -2px);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 25px 0;
+  color: var(--primary);
+  font-weight: bold;
+}
+
+.divider::before, .divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 2px solid var(--primary);
+  margin: 0 10px;
+}
+
+.prvncs-div-r1-text{
+   display: flex;
+  gap: 44px;
+  padding-left: 55px;
+  padding-top: 30px;
+}
+
+.prvnc-div-txt{
+  width: 300px;
+}
+
+.prvncs-div-r2-text{
+   display: flex;
+  gap: 44px;
+  padding-left: 55px;
+  padding-top: 30px;
+}
+
+.prvnc {
+  font-size: 40px;
+}
+
+.prvnc-info {
+  padding-top: 10px;
+  font-size: 20px;
+  font-weight: 100;
+}
+
+
+
